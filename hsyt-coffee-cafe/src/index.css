@@ -1,0 +1,26 @@
+html,body,#root{
+  height: 100%;
+  margin: 0px;
+  scroll-behavior: smooth;
+}
+/* div,section{
+  outline: 2px solid  black
+} */
+.max-container{
+  max-width: 900px;
+}
+.content-center{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.division{
+  width: 100%;
+  height: 120px;
+}
+.logo{
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+
+}

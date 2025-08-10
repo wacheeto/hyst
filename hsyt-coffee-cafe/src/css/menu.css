@@ -1,0 +1,23 @@
+/* div{
+    outline: 2px solid black;
+} */
+/* id */
+#menu-bg{
+    /* height: 100%;
+    background-image: url("../assets/bg-assets/small-stars.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat:repeat; */
+}
+#img-menu{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/* class */
+.max-container-menu{
+    max-width: 700px;
+}
+.coffee-logo-container{
+    height: 350px;
+}

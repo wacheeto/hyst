@@ -1,0 +1,104 @@
+/* ids */
+#hero{
+    /* background-color: red; */
+    height: 92vh;
+    background-image: url("../assets/bg-assets/stars.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* #about{
+    background-color: green;
+}
+#location{
+    background-color:aqua;
+}
+#reviews{
+    background-color:blue;
+} */
+/* #menu{
+} */
+#earth-img{
+    object-fit: cover;
+}
+#last{
+    height: 92vh;
+    background-image: url("../assets/bg-assets/wave.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#location-img{
+    object-fit: cover;
+    border-radius: 12px;
+    outline: 2px solid black;
+}
+/* classes */
+.info-containers{
+    height: 60px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 17px;
+    color: white;
+}
+.col-test{
+    height: 400px;
+}
+.shake-container {
+  background-color: #222222;
+  height: 350px;
+  width: 100%;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  color: white;
+}
+
+.icon-container {
+  display: flex;
+  align-items: center;
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.info-text-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  gap: 4px;
+}
+
+.see-more {
+  text-decoration: none;
+  color: #f8f8f8;
+  margin-top: auto;
+}
+.shake-container:hover{
+    transform: rotateZ(2deg);
+}
+.reviews-container{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    color: white;
+}
+.star-container {
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+}
+.review-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    gap: 4px;
+}

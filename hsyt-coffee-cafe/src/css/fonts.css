@@ -1,0 +1,25 @@
+.large-text{
+  font-size: 5rem;
+}
+.info-text{
+  font-size: 1.5rem;
+}
+/* .main-font {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+} */
+.sub-font {
+  font-family: "Archivo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.main-font{
+  font-family: "Libertinus Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+}
