@@ -110,7 +110,7 @@ const Home = () => {
                       From smooth and mellow to bold and adventurous, our coffee menu is crafted to suit every mood. Each cup begins with carefully selected beans, roasted to perfection, and brewed with love.
                     </span>
                   </div>
-                  <HashLink smooth to="/menu/#menu-coffees" className='see-more sub-font'>
+                  <HashLink smooth to="/menu#menu-coffees" className='see-more sub-font'>
                     See more
                   </HashLink>
                 </div>
@@ -126,7 +126,7 @@ const Home = () => {
                       Earthy, vibrant, and calming — our matcha is made from finely ground premium green tea leaves, whisked to a smooth, frothy perfection. Naturally rich in antioxidants and gentle energy, it’s the perfect sip for a mindful moment.
                     </span>
                   </div>
-                  <HashLink smooth to="/menu/#menu-coffees" className='see-more sub-font'>
+                  <HashLink smooth to="/menu#menu-coffees" className='see-more sub-font'>
                     See more
                   </HashLink>
                 </div>
@@ -142,7 +142,7 @@ const Home = () => {
                       Perfect for pairing with your favorite brew, our snacks are made to satisfy — from flaky, buttery pastries to fresh, savory bites. Whether you’re in the mood for something sweet or something hearty.
                     </span>
                   </div>
-                  <HashLink smooth to="/menu/#menu-snacks" className='see-more sub-font'>
+                  <HashLink smooth to="/menu#menu-snacks" className='see-more sub-font'>
                     See more
                   </HashLink>
                 </div>

@@ -31,7 +31,6 @@
 #location-img{
     object-fit: cover;
     border-radius: 12px;
-    outline: 2px solid black;
 }
 /* classes */
 .info-containers{
